@@ -63,7 +63,7 @@ ninja.data = [{
           title: 'Strong at Mathematics, Unreliable at Judgment',
           description: "An experimental study of AI in optimization research",
           section: "Blogs",handler: () => {
-              window.location.href = "/blogs/ai-for-optimization/";
+              window.location.href = "/blogs/2026-12_ai-for-optimization/";
             },},{id: "news-2013-02-hetnet-paper",
           title: '2013 02 Hetnet Paper',
           description: "",
